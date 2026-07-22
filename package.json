@@ -1,0 +1,25 @@
+{
+  "name": "all-tools-kyy",
+  "version": "1.0.0",
+  "description": "All Tools KYY - Portal tools all-in-one by Rifkyy sensei",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": ["tools", "downloader", "portal", "express"],
+  "author": "Rifkyy sensei",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "axios": "^1.7.9",
+    "cheerio": "^1.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "qrcode": "^1.5.4"
+  }
+}

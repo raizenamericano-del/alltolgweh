@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="All Tools KYY - Portal tools all-in-one: downloader, maker, QR, kalkulator, password, morse dan lainnya. By Rifkyy sensei" />
+  <meta name="author" content="Rifkyy sensei" />
+  <meta name="theme-color" content="#05060f" />
+  <title>⚡ All Tools KYY — by Rifkyy sensei</title>
+
+  <!-- Favicon (inline SVG petir) -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>" />
+
+  <!-- Google Fonts (degrade gracefully kalau offline) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <!-- Background animasi -->
+  <div class="bg-aurora" aria-hidden="true"></div>
+  <canvas id="particles" aria-hidden="true"></canvas>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <!-- ================= HEADER ================= -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="brand-logo">⚡</span>
+        <div class="brand-text">
+          <h1>All Tools <span class="grad">KYY</span></h1>
+          <p>by <b>Rifkyy sensei</b></p>
+        </div>
+      </div>
+      <div class="header-status">
+        <span class="status-dot"></span> Online
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- ================= HERO ================= -->
+    <section class="hero">
+      <h2 class="hero-title">Semua Tools dalam <span class="grad">Satu Tempat</span></h2>
+      <p class="hero-sub" id="typingText">Downloader • Maker • QR • Kalkulator • Password • Morse</p>
+    </section>
+
+    <!-- ================= PANEL INFO PENGUNJUNG ================= -->
+    <section class="info-panel glass">
+      <div class="info-grid">
+        <div class="info-item"><span class="info-label">🌏 Negara</span><b id="infoCountry">Mendeteksi…</b></div>
+        <div class="info-item"><span class="info-label">📱 Device</span><b id="infoDevice">—</b></div>
+        <div class="info-info info-item"><span class="info-label">🧭 Browser</span><b id="infoBrowser">—</b></div>
+        <div class="info-item"><span class="info-label">💻 OS</span><b id="infoOS">—</b></div>
+        <div class="info-item"><span class="info-label">🕒 Waktu Lokal</span><b id="infoClock">—</b></div>
+        <div class="info-item">
+          <span class="info-label">📶 Status</span>
+          <b class="status-online">● Online</b>
+          <div class="progress"><div class="progress-bar" id="progressBar"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TOOLBAR (search + tab) ================= -->
+    <section class="toolbar">
+      <div class="search-box">
+        <span>🔍</span>
+        <input type="text" id="searchInput" placeholder="Cari tools… (mis. qr, tiktok, password)" autocomplete="off" />
+      </div>
+      <div class="tabs" id="tabs">
+        <button class="tab active" data-cat="all">Semua</button>
+        <button class="tab" data-cat="downloader">Downloader</button>
+        <button class="tab" data-cat="maker">Maker</button>
+        <button class="tab" data-cat="tools">Tools</button>
+      </div>
+    </section>
+
+    <!-- ================= GRID TOOLS ================= -->
+    <section class="tools-grid" id="toolsGrid"><!-- kartu dirender via JS --></section>
+
+    <p class="empty-state" id="emptyState" hidden>😕 Tools tidak ditemukan…</p>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <p>© <span id="year"></span> <b>All Tools KYY</b> — Developed with 💜 by <b>Rifkyy sensei</b></p>
+    <p class="footer-note">Gunakan dengan bijak. Hormati hak cipta & ketentuan tiap platform.</p>
+  </footer>
+
+  <!-- ================= MODAL ================= -->
+  <div class="modal-overlay" id="modalOverlay" hidden>
+    <div class="modal glass">
+      <div class="modal-header">
+        <h3 id="modalTitle">Tool</h3>
+        <button class="modal-close" id="modalClose">✕</button>
+      </div>
+      <div class="modal-body" id="modalBody"><!-- diisi via JS --></div>
+    </div>
+  </div>
+
+  <!-- ================= TOAST ================= -->
+  <div class="toast-wrap" id="toastWrap"></div>
+
+  <script src="/js/app.js"></script>
+</body>
+</html>
